@@ -1,0 +1,6 @@
+{
+  "name": "Spanish-Armenian Irregular Verbs",
+  "description": "An interactive conjugator trainer and complete theory handbook for 46 Spanish irregular verbs in Armenian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
